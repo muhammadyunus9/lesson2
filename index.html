@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Novara Studio — Architecture &amp; Interior Design</title>
+  <meta name="description" content="Novara Studio designs residential and commercial spaces with precision, restraint, and craft. Based in the details." />
+
+  <!-- Google Fonts: Fraunces (display), Inter (body), JetBrains Mono (labels/data) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= LOADER ================= -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <svg class="loader__mark" viewBox="0 0 60 60" fill="none">
+      <circle cx="30" cy="30" r="26" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <path d="M30 10 L30 50 M10 30 L50 30" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+    <span class="loader__label">DRAFTING&nbsp;THE&nbsp;PAGE</span>
+  </div>
+
+  <!-- ================= SKIP LINK (a11y) ================= -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Novara Studio — home">
+        <span class="nav__logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M2 21 L12 3 L22 21 Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 21 L12 12 L16 21" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        </span>
+        Novara
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">Studio</a>
+        <a href="#testimonials">Clients</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></g></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </button>
+        <a href="#contact" class="btn btn--sm btn--primary" data-ripple>Book a call</a>
+        <button class="nav__burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__spotlight" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__copy reveal" data-reveal="up">
+          <p class="eyebrow"><span class="eyebrow__tick"></span>Architecture &amp; Interior Design Studio — Est. 2008</p>
+          <h1 class="hero__title">We draft spaces<br> people <em>remember</em>.</h1>
+          <p class="hero__sub">Novara is a small studio that designs homes, offices and public interiors around how they'll actually be lived in — not how they'll photograph on day one.</p>
+          <div class="hero__actions">
+            <a href="#work" class="btn btn--primary btn--lg" data-ripple>View portfolio</a>
+            <a href="#contact" class="btn btn--ghost btn--lg" data-ripple>Book a consultation</a>
+          </div>
+          <div class="hero__meta">
+            <div><strong>120+</strong><span>Projects delivered</span></div>
+            <div><strong>18</strong><span>Years in practice</span></div>
+            <div><strong>6</strong><span>Design awards</span></div>
+          </div>
+        </div>
+
+        <div class="hero__art reveal" data-reveal="zoom" aria-hidden="true">
+          <svg class="blueprint" viewBox="0 0 420 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- dimension ticks -->
+            <g class="bp-dim" stroke="currentColor" stroke-width="1">
+              <line x1="20" y1="40" x2="20" y2="420"/>
+              <line x1="14" y1="40" x2="26" y2="40"/>
+              <line x1="14" y1="420" x2="26" y2="420"/>
+            </g>
+            <!-- building elevation, drawn via stroke-dashoffset animation -->
+            <path class="bp-line" d="M60 420 L60 180 L150 120 L240 180 L240 420" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path class="bp-line" d="M90 420 L90 260 L120 260 L120 420" stroke="currentColor" stroke-width="1.4"/>
+            <path class="bp-line" d="M160 420 L160 260 L190 260 L190 420" stroke="currentColor" stroke-width="1.4"/>
+            <path class="bp-line" d="M210 420 L210 260 L230 260 L230 420" stroke="currentColor" stroke-width="1.4"/>
+            <circle class="bp-line" cx="150" cy="120" r="4" stroke="currentColor" stroke-width="1.4"/>
+            <path class="bp-line" d="M260 420 L260 300 L330 300 L330 420" stroke="currentColor" stroke-width="2"/>
+            <path class="bp-line" d="M280 420 L280 330 L310 330 L310 420" stroke="currentColor" stroke-width="1.4"/>
+            <line class="bp-line" x1="40" y1="420" x2="360" y2="420" stroke="currentColor" stroke-width="2"/>
+            <text x="40" y="450" class="bp-label">ELEVATION — SCALE 1:100</text>
+          </svg>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#work" aria-label="Scroll to work">
+        <span></span>Scroll
+      </a>
+    </section>
+
+    <!-- ================= LOGO STRIP ================= -->
+    <section class="marquee" aria-label="Featured in">
+      <div class="marquee__track">
+        <span>ARCHDAILY</span><span>DWELL</span><span>WALLPAPER*</span><span>DEZEEN</span><span>ELLE DECOR</span><span>DOMUS</span>
+        <span aria-hidden="true">ARCHDAILY</span><span aria-hidden="true">DWELL</span><span aria-hidden="true">WALLPAPER*</span><span aria-hidden="true">DEZEEN</span><span aria-hidden="true">ELLE DECOR</span><span aria-hidden="true">DOMUS</span>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+      <div class="section__inner about__grid">
+        <div class="about__art reveal" data-reveal="up">
+          <div class="about__frame">
+            <svg viewBox="0 0 300 360" width="100%" height="100%" fill="none">
+              <rect x="1" y="1" width="298" height="358" stroke="currentColor" stroke-width="1" opacity=".35"/>
+              <path d="M30 300 L30 140 L150 60 L270 140 L270 300" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M30 300 L270 300" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M90 300 L90 190 L210 190 L210 300" stroke="currentColor" stroke-width="1"/>
+              <circle cx="150" cy="240" r="26" stroke="currentColor" stroke-width="1"/>
+            </svg>
+            <span class="corner corner--tl"></span><span class="corner corner--br"></span>
+          </div>
+        </div>
+        <div class="about__copy reveal" data-reveal="up">
+          <p class="eyebrow"><span class="eyebrow__tick"></span>The studio</p>
+          <h2 class="h2">Precision first. Trend, never.</h2>
+          <p>Novara was founded in 2008 on a simple objection: most design firms sell a look, not a fit. We start every project from how a room gets used at 7am on a Tuesday, then let the materials and light follow from that.</p>
+          <p>Every drawing is drafted in-house, every finish is sourced and tested before it's specified, and every project gets the same principal-led attention whether it's a studio apartment or a 40,000 sq ft office.</p>
+          <ul class="about__list">
+            <li><strong>Considered, not decorative.</strong> Every material choice has a reason we can state in one sentence.</li>
+            <li><strong>Built to be lived in.</strong> We design for maintenance, light and daily use before we design for photographs.</li>
+            <li><strong>One team, start to finish.</strong> The person who sketches the concept is the person who signs off on-site.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="services" id="services">
+      <div class="section__inner">
+        <div class="section__head reveal" data-reveal="up">
+          <p class="eyebrow"><span class="eyebrow__tick"></span>What we do</p>
+          <h2 class="h2">Four ways to work with us</h2>
+        </div>
+        <div class="cards">
+          <article class="card reveal" data-reveal="up">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="26" height="26"><path d="M4 28 L4 14 L16 6 L28 14 L28 28 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 28 V19 H20 V28" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Residential Design</h3>
+            <p>Full-service design for houses and apartments, from spatial planning through to furniture selection and styling.</p>
+            <a href="#contact" class="card__link">Start a project <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card reveal" data-reveal="up">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="26" height="26"><rect x="5" y="6" width="22" height="20" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 12h4M10 17h4M10 22h4M18 12h4M18 17h4M18 22h4" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Commercial Interiors</h3>
+            <p>Offices, retail and hospitality spaces designed to hold up under real daily traffic without losing character.</p>
+            <a href="#contact" class="card__link">Start a project <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card reveal" data-reveal="up">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="26" height="26"><path d="M6 26 L6 6 L26 6 L26 16 L16 16 L16 26 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M20 20 L27 27 M27 20 L20 27" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Renovation &amp; Restoration</h3>
+            <p>Careful, structurally sound renovation of period and existing buildings, keeping what's worth keeping.</p>
+            <a href="#contact" class="card__link">Start a project <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card reveal" data-reveal="up">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="26" height="26"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 10v6l4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Design Consultation</h3>
+            <p>A single, focused session for anyone who needs a second pair of professional eyes before they commit.</p>
+            <a href="#contact" class="card__link">Start a project <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats">
+      <div class="section__inner stats__grid">
+        <div class="stat reveal" data-reveal="up">
+          <span class="stat__num" data-count="120" data-suffix="+">0</span>
+          <span class="stat__dim" aria-hidden="true"></span>
+          <span class="stat__label">Projects completed</span>
+        </div>
+        <div class="stat reveal" data-reveal="up">
+          <span class="stat__num" data-count="18">0</span>
+          <span class="stat__dim" aria-hidden="true"></span>
+          <span class="stat__label">Years in practice</span>
+        </div>
+        <div class="stat reveal" data-reveal="up">
+          <span class="stat__num" data-count="45" data-suffix="+">0</span>
+          <span class="stat__dim" aria-hidden="true"></span>
+          <span class="stat__label">Craftspeople in our network</span>
+        </div>
+        <div class="stat reveal" data-reveal="up">
+          <span class="stat__num" data-count="98" data-suffix="%">0</span>
+          <span class="stat__dim" aria-hidden="true"></span>
+          <span class="stat__label">Clients who return or refer</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO ================= -->
+    <section class="work" id="work">
+      <div class="section__inner">
+        <div class="section__head reveal" data-reveal="up">
+          <p class="eyebrow"><span class="eyebrow__tick"></span>Selected work</p>
+          <h2 class="h2">A studio built on 120 finished rooms</h2>
+        </div>
+
+        <div class="filters reveal" data-reveal="up" role="tablist" aria-label="Filter projects by category">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter" data-filter="residential" role="tab" aria-selected="false">Residential</button>
+          <button class="filter" data-filter="commercial" role="tab" aria-selected="false">Commercial</button>
+          <button class="filter" data-filter="renovation" role="tab" aria-selected="false">Renovation</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="residential" style="--hue:20;">
+            <div class="gallery__media"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_FupSxJFrtlx4AzX-Gy5N-5TXoEXRrI90Ni_xFlj5WAI2Q2ymGV8YDa8&s=10" alt="Maren House interior" loading="lazy" onerror="this.remove()"><span class="gallery__tag">01</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Maren House</h3><p>Private residence · Coastal renovation</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="commercial" style="--hue:205;">
+            <div class="gallery__media"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICA8KlYGgqycGXXBJE3k8GYIjoPLIazEgNyNbV5L20wLVMtUE-3DDiRKl&s=10" alt="Foundry Works office interior" loading="lazy" onerror="this.remove()"><span class="gallery__tag">02</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Foundry Works</h3><p>Coworking office · 12,000 sq ft</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="residential" style="--hue:150;">
+            <div class="gallery__media"><img src="https://i.ytimg.com/vi/UwtjrzIdGrk/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBwtFeWSiulgvg6-2KsYqC5b8Wu4w" alt="Alder Apartment interior" loading="lazy" onerror="this.remove()"><span class="gallery__tag">03</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Alder Apartment</h3><p>Private residence · Full fit-out</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="renovation" style="--hue:35;">
+            <div class="gallery__media"><img src="https://i.ytimg.com/vi/AHjzY0jrfbg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBoUZ82QdMFPrilZX-hgZZBrDPptw" alt="Corn Exchange restoration" loading="lazy" onerror="this.remove()"><span class="gallery__tag">04</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Corn Exchange</h3><p>Heritage restoration · Retail</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="commercial" style="--hue:260;">
+            <div class="gallery__media"><img src="https://frankfurt.apollo.olxcdn.com/v1/files/5eut7ifkt56a1-UZ/image;s=1000x750" alt="Table &amp; Vine restaurant interior" loading="lazy" onerror="this.remove()"><span class="gallery__tag">05</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Table &amp; Vine</h3><p>Restaurant interior · 60 covers</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="renovation" style="--hue:5;">
+            <div class="gallery__media"><img src="https://frankfurt.apollo.olxcdn.com/v1/files/it4jhq9gyych-UZ/image;s=2000x1414" alt="Millhouse Barn conversion" loading="lazy" onerror="this.remove()"><span class="gallery__tag">06</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Millhouse Barn</h3><p>Structural renovation · Studio conversion</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="residential" style="--hue:190;">
+            <div class="gallery__media"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTydP0QOC_BO8k5bEu1FCz4p-h13KPHqAIxSXTGf5k7kLJnYr_MKv6A1-rt&s=10" alt="Kestrel Loft interior" loading="lazy" onerror="this.remove()"><span class="gallery__tag">07</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Kestrel Loft</h3><p>Private residence · Interior refresh</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="commercial" style="--hue:95;">
+            <div class="gallery__media"><img src="https://lets.uz/uploads/820240208125805[1]20240729193822.jpg" alt="Birchwood Café interior" loading="lazy" onerror="this.remove()"><span class="gallery__tag">08</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Birchwood Café</h3><p>Café interior · Full fit-out</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="renovation" style="--hue:320;">
+            <div class="gallery__media"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbpnxy3PdOHpGQXL8dwacFKKDW-XF_rmmoZPjBMAEZpw&s" alt="Aldgate Mill restoration" loading="lazy" onerror="this.remove()"><span class="gallery__tag">09</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Aldgate Mill</h3><p>Heritage restoration · Studio conversion</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="commercial" style="--hue:45;">
+            <div class="gallery__media"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNKz7Q_fpZdWYDVcgsvUeCr8lEdypIX-kxNYG71jdDcQ&s" alt="Halden & Co showroom" loading="lazy" onerror="this.remove()"><span class="gallery__tag">10</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Halden &amp; Co</h3><p>Retail showroom · Full fit-out</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="commercial" style="--hue:170;">
+            <div class="gallery__media"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd8kjGYsm-PKPgD_riCXYhjkl0ee5jeDolY8tUpeAd6Un99h27d5XRlIlA&s=10" alt="Vessel Coworking interior" loading="lazy" onerror="this.remove()"><span class="gallery__tag">11</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Vessel Coworking</h3><p>Commercial interior · Full fit-out</p></figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-reveal="up" data-cat="residential" style="--hue:280;">
+            <div class="gallery__media"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3IQCTIenIdFysg7Aqidhjqfi9d-Rar8zSX_JIk2tc5g&s" alt="Willow Court residence" loading="lazy" onerror="this.remove()"><span class="gallery__tag">12</span><span class="gallery__view">View project <svg viewBox="0 0 16 16" width="13" height="13"><path d="M4 12 L12 4 M6 4 h6 v6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <figcaption><h3>Willow Court</h3><p>Private residence · Interior refresh</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="testimonials" id="testimonials">
+      <div class="section__inner">
+        <div class="section__head reveal" data-reveal="up">
+          <p class="eyebrow"><span class="eyebrow__tick"></span>Clients</p>
+          <h2 class="h2">Said better by the people who hired us</h2>
+        </div>
+
+        <div class="quotes">
+          <blockquote class="quote reveal" data-reveal="up">
+            <p>“Novara asked more questions about how we actually live than any architect we'd spoken to before. The house works the way our mornings work.”</p>
+            <footer><strong>Priya &amp; Tom Anders</strong><span>Maren House</span></footer>
+          </blockquote>
+          <blockquote class="quote reveal" data-reveal="up">
+            <p>“They redesigned our office without a single day of downtime for the team. Every department got what they actually needed, not a showroom.”</p>
+            <footer><strong>Dana Okafor</strong><span>COO, Foundry Collective</span></footer>
+          </blockquote>
+          <blockquote class="quote reveal" data-reveal="up">
+            <p>“Restoring a listed building is unforgiving work. Novara's team understood the structure before they touched a single finish.”</p>
+            <footer><strong>Marcus Webb</strong><span>Corn Exchange Trust</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="faq" id="faq">
+      <div class="section__inner faq__grid">
+        <div class="reveal" data-reveal="up">
+          <p class="eyebrow"><span class="eyebrow__tick"></span>Questions</p>
+          <h2 class="h2">Before you write to us</h2>
+          <p class="faq__sub">Answers to what most new clients ask on the first call.</p>
+        </div>
+
+        <div class="accordion reveal" data-reveal="up">
+          <div class="accordion__item">
+            <h3>
+              <button class="accordion__trigger" aria-expanded="true">
+                How long does a typical project take?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel" style="max-height:none">
+              <p>A single room refresh runs 6–10 weeks from concept to install. A full home typically takes 4–9 months depending on scope and whether structural work is involved. We give you a project-specific schedule at the proposal stage, not a generic range.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3>
+              <button class="accordion__trigger" aria-expanded="false">
+                Do you work outside the region you're based in?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel">
+              <p>Yes. Roughly a third of our current projects are remote-led, with periodic site visits at key construction milestones. Design development itself happens over video review, which most clients end up preferring.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3>
+              <button class="accordion__trigger" aria-expanded="false">
+                What's the difference between a consultation and a full project?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel">
+              <p>A consultation is a single paid session, usually two hours, where we review your space and give direct, specific recommendations you can act on yourself. A full project means we design, source and manage the work through to completion.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3>
+              <button class="accordion__trigger" aria-expanded="false">
+                How is Novara's fee structured?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel">
+              <p>Most projects are a fixed design fee agreed at proposal stage, plus a percentage for procurement if we're sourcing furniture and finishes on your behalf. You'll always see the full number before you sign anything.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+      <div class="section__inner contact__grid">
+        <div class="contact__intro reveal" data-reveal="up">
+          <p class="eyebrow"><span class="eyebrow__tick"></span>Get in touch</p>
+          <h2 class="h2">Tell us about the space.</h2>
+          <p>Fill in the brief and a principal will reply within two working days — not a booking assistant, an actual designer who'll be on your project.</p>
+          <ul class="contact__details">
+            <li><span>Studio</span>14 Kettner Row, London EC2</li>
+            <li><span>Email</span>hello@novara-studio.example</li>
+            <li><span>Phone</span>+44 20 7946 0891</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" data-reveal="up" id="contactForm" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name" />
+              <span class="field__error">Please enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email" />
+              <span class="field__error">Please enter a valid email.</span>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="projectType">Project type</label>
+              <select id="projectType" name="projectType" required>
+                <option value="" disabled selected>Choose one</option>
+                <option>Residential design</option>
+                <option>Commercial interiors</option>
+                <option>Renovation &amp; restoration</option>
+                <option>Design consultation</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="budget">Approximate budget</label>
+              <select id="budget" name="budget">
+                <option value="" disabled selected>Choose one</option>
+                <option>Under £25k</option>
+                <option>£25k – £100k</option>
+                <option>£100k – £500k</option>
+                <option>£500k+</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Tell us about the project</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <span class="field__error">Please add a short description.</span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg" data-ripple>
+            <span class="btn__text">Send the brief</span>
+          </button>
+          <p class="form__success" id="formSuccess" role="status">Thanks — your brief has been sent. We'll reply within two working days.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="section__inner footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="nav__logo">
+          <span class="nav__logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M2 21 L12 3 L22 21 Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 21 L12 12 L16 21" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </span>
+          Novara
+        </a>
+        <p>A small architecture &amp; interior design studio, based in the details.</p>
+        <div class="footer__social" aria-label="Social links">
+          <a href="https://www.instagram.com/usmonovv.1525" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 18c1-3 1.4-5.6 1.9-8a2.2 2.2 0 1 1 4.3.8c-.3 1.6-1 3-2.7 3-1.4 0-2-1-1.7-2.2" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8.5" r="1.2" fill="currentColor"/><path d="M8 11.5v6M12 17.5v-4c0-2 3-2.3 3 0v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Studio</h4>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Clients</a>
+      </div>
+      <div class="footer__col">
+        <h4>Support</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Careers</a>
+      </div>
+
+      <div class="footer__col footer__newsletter">
+        <h4>Studio notes</h4>
+        <p>Occasional notes on finished projects. No spam, unsubscribe any time.</p>
+        <form class="newsletter" id="newsletterForm">
+          <input type="email" placeholder="you@email.com" aria-label="Email address" required />
+          <button type="submit" aria-label="Subscribe" data-ripple>
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> Novara Studio. All rights reserved.</p>
+      <div class="footer__legal"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </footer>
+
+  <!-- ================= SCROLL TO TOP ================= -->
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- ================= LIGHTBOX (portfolio image viewer) ================= -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox__frame">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Close image">
+        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <img id="lightboxImg" src="" alt="" />
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
